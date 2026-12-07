@@ -208,7 +208,7 @@ const EdiliziaInCloud = () => {
                   key={l.href}
                   href={l.href}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel={"nofollow" in l && l.nofollow ? "nofollow noopener noreferrer" : "noopener noreferrer"}
                   className="inline-flex items-center gap-1.5 rounded-full border border-[#F26A21]/40 bg-[#F26A21]/10 px-4 py-2 text-sm font-medium text-[#F26A21] transition-colors hover:bg-[#F26A21]/20"
                 >
                   {l.label}

@@ -6,7 +6,8 @@ export const mainLinks = [
   { label: "Tutte le funzionalità", href: `${EIC}/funzionalita/` },
   { label: "Prezzi e piani", href: `${EIC}/prezzi/` },
   { label: "Richiedi una demo", href: `${EIC}/demo/` },
-  { label: "Accedi all'app", href: "https://app.ediliziaincloud.com/login" },
+  // L'app è noindex: nofollow evita che Google spenda scansioni sul login.
+  { label: "Accedi all'app", href: "https://app.ediliziaincloud.com/login", nofollow: true },
 ];
 
 // Sitelink alle funzionalità reali, raggruppate per area operativa

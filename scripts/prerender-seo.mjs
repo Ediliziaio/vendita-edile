@@ -618,7 +618,7 @@ function buildRoutes({ articles, hubs, glossary, glossaryGroups, legalDocs, main
     body: `<article><h1>Il gestionale con AI per le imprese edili</h1><p>Cantieri, margini reali, cassa, fatturazione, CRM e preventivi in un'unica piattaforma.</p>
       <h2>Le domande sui numeri dell'impresa</h2>${painPoints.map(p => `<h3>${esc(p.q)}</h3><p>${esc(p.a)}</p>`).join("")}
       <h2>Funzionalità per area operativa</h2>${areas.map(a => `<section><h3>${esc(a.area)}</h3><p>${esc(a.desc)}</p><ul>${a.links.map(l => `<li><a href="${esc(l.href)}">${esc(l.label)}</a></li>`).join("")}</ul></section>`).join("")}
-      <nav aria-label="Sito ufficiale Edilizia in Cloud"><ul>${mainLinks.map(l => `<li><a href="${esc(l.href)}">${esc(l.label)}</a></li>`).join("")}</ul></nav><p><a href="/blog/gestionale-edilizia-in-cloud">Come collegare il gestionale al processo commerciale</a></p></article>`,
+      <nav aria-label="Sito ufficiale Edilizia in Cloud"><ul>${mainLinks.map(l => `<li><a href="${esc(l.href)}"${l.nofollow ? ' rel="nofollow"' : ""}>${esc(l.label)}</a></li>`).join("")}</ul></nav><p><a href="/blog/gestionale-edilizia-in-cloud">Come collegare il gestionale al processo commerciale</a></p></article>`,
   });
 
   // --- Pagine legali ---
