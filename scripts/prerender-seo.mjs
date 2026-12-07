@@ -656,6 +656,21 @@ function buildRoutes({ articles, hubs, glossary, glossaryGroups, legalDocs, main
  * 5. Scrittura dei file
  * ------------------------------------------------------------------ */
 
+// Piè di pagina statico: lo stesso elenco del Footer React. Senza, l'HTML
+// pre-renderizzato non linkava glossario e pagine legali, che per Google
+// risultavano orfane (nessun link interno nell'HTML iniziale).
+const STATIC_FOOTER = `<footer><nav aria-label="Piè di pagina"><ul>${[
+  ["/", "Home"],
+  ["/vendita-serramenti", "Come vendere serramenti"],
+  ["/formazione-commerciale", "Formazione commerciale"],
+  ["/blog", "Blog"],
+  ["/glossario", "Glossario"],
+  ["/edilizia-in-cloud", "EdiliziaInCloud"],
+  ["/privacy", "Privacy Policy"],
+  ["/cookie", "Cookie Policy"],
+  ["/termini", "Termini e Condizioni"],
+].map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul></nav></footer>`;
+
 async function main() {
   const content = await loadContent();
   // Prima delle rotte: serve la mappa degli asset con hash per poter
@@ -678,7 +693,7 @@ async function main() {
       : html.replace(/<title>[\s\S]*?<\/title>/, headBlock);
 
     // Inietta il contenuto reale dentro #root (React lo rimpiazza al mount)
-    html = replaceRootContent(html, `\n${route.body.trim()}${route.path === "/" ? renderPriorityPaths() : ""}\n    `);
+    html = replaceRootContent(html, `\n${route.body.trim()}${route.path === "/" ? renderPriorityPaths() : ""}\n${STATIC_FOOTER}\n    `);
 
     await writeStaticRoute(dist, route.path, html);
 
