@@ -213,6 +213,9 @@ const BlogPost = () => {
                     <Link
                       key={tag}
                       to={`/blog?tag=${encodeURIComponent(tag)}`}
+                      // /blog?tag= ha il canonical su /blog: nofollow evita che
+                      // Google spenda scansioni su decine di varianti dello stesso URL.
+                      rel="nofollow"
                       className="rounded-full border border-border px-3 py-1 text-xs text-muted-foreground transition-colors hover:border-secondary/60 hover:text-secondary"
                     >
                       #{tag}
