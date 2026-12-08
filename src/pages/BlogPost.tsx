@@ -6,6 +6,7 @@ import { ArrowLeft, Clock, Calendar, CheckCircle2, ArrowUpRight, Compass } from 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { SEOHead } from "@/components/SEOHead";
+import GooglePreferiti from "@/components/GooglePreferiti";
 import { MarkdownRenderer } from "@/components/blog/MarkdownRenderer";
 import { TableOfContents } from "@/components/blog/TableOfContents";
 import { ArticleCard } from "@/components/blog/ArticleCard";
@@ -147,6 +148,8 @@ const BlogPost = () => {
                     {article.readingTime} min di lettura
                   </span>
                 </div>
+
+                <GooglePreferiti />
               </motion.div>
             </div>
           </header>
