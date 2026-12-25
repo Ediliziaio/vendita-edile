@@ -18,7 +18,7 @@ const article: Article = {
   "keyword": "come aprire uno showroom serramenti",
   "readingTime": 8,
   "publishedAt": "2026-10-24",
-  "updatedAt": "2026-10-24",
+  "updatedAt": "2026-12-25",
   "author": flo,
   "cover": cover,
   "keyTakeaways": [
@@ -32,6 +32,14 @@ const article: Article = {
 Per aprire uno showroom di serramenti occorre definire clienti, territorio, forniture, rilievo e posa, oltre allo spazio espositivo. Il progetto regge quando ogni contatto ha un percorso fino alla consegna e i margini coprono i costi della struttura. Non esiste un investimento iniziale valido per tutti: una rivendita, un produttore con sala mostra e uno studio su appuntamento hanno necessità differenti.
 
 Questa guida riguarda l’avvio e l’organizzazione. Se hai già aperto e vuoi migliorare gli incontri con i clienti, leggi invece [come vendere di più in showroom](/blog/vendere-di-piu-in-showroom).
+
+## Quanto denaro serve prima di aprire lo showroom?
+
+Separa le uscite una tantum dalle spese che ripartono ogni mese. In una simulazione con 12.000 euro per l’allestimento, 8.000 per i campioni e 4.000 di deposito cauzionale, prima di aprire devi avere 24.000 euro disponibili. Il deposito impegna liquidità anche se potrai recuperarlo.
+
+Con altri 6.000 euro di uscite mensili, due mesi senza incassi portano il fabbisogno a 36.000 euro. Se nel frattempo devi anticipare 5.000 euro al fornitore e ricevi 2.000 euro dal cliente, devi coprire altri 3.000 euro. In questo scenario semplificato servono quindi 39.000 euro. Sono cifre di esempio, da sostituire con offerte e scadenze reali.
+
+Prima di firmare il contratto del locale, fai una seconda prova spostando il primo saldo di trenta giorni. Annota quale pagamento rimarrebbe scoperto e se puoi dilazionare la fornitura dei campioni o ridurre l’esposizione iniziale.
 
 ## 1. Scegli che cosa vendi e a chi
 
